@@ -3,6 +3,7 @@
   margin: 0 auto;
   padding: 2rem;
   text-align: center;
+  width: 100%;
 }
 
 .logo {
@@ -16,6 +17,37 @@
 }
 .logo.react:hover {
   filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.dropdown {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  align-items: start;
+}
+
+.dropdown label {
+  font-weight: bold;
+}
+
+.dropdown select {
+  padding: 0.5rem;
+  width: 100%;
+}
+
+.dropdown select:disabled {
+  background-color: #f0f0f0;
+  cursor: not-allowed;
 }
 
 @keyframes logo-spin {

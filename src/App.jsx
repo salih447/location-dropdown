@@ -34,7 +34,7 @@ function App() {
   };
 
   return (
-    <div>
+    <div className="container">
       <div className="dropdown">
         <label htmlFor="country">Country</label>
         <select
@@ -81,6 +81,16 @@ function App() {
             </option>
           ))}
         </select>
+      </div>
+
+      <div className="selected-location">
+        <p>
+          Selected Country: {selectedCountry}
+          <br />
+          Selected State: {selectedState}
+          <br />
+          Selected City: {selectedCity}
+        </p>
       </div>
     </div>
   );
