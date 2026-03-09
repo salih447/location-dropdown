@@ -1,0 +1,22 @@
+export const dataLocations = {
+  "United States": {
+    California: ["San Francisco", "Los Angeles", "San Diego"],
+    Texas: ["Austin", "Houston", "Dallas"],
+    "New York": ["New York City", "Buffalo", "Rochester"],
+    Florida: ["Miami", "Tampa", "Orlando"],
+    Illinois: ["Chicago", "Springfield", "Naperville"],
+    Michigan: ["Detroit", "Grand Rapids", "Lansing"],
+    Ohio: ["Columbus", "Cleveland", "Cincinnati"],
+    Pennsylvania: ["Philadelphia", "Pittsburgh", "Allentown"],
+  },
+  Canada: { Ontario: ["Toronto", "Ottawa", "Hamilton"] },
+  "United Kingdom": { England: ["London", "Manchester", "Liverpool"] },
+  Australia: { "New South Wales": ["Sydney", "Newcastle", "Wollongong"] },
+  "New Zealand": { Auckland: ["Auckland", "Wellington", "Christchurch"] },
+  "South Africa": { Johannesburg: ["Johannesburg", "Pretoria", "Durban"] },
+  India: { Maharashtra: ["Mumbai", "Pune", "Nagpur"] },
+  China: { Beijing: ["Beijing", "Shanghai", "Tianjin"] },
+  Japan: { Tokyo: ["Tokyo", "Osaka", "Nagoya"] },
+  Korea: { Seoul: ["Seoul", "Busan", "Incheon"] },
+  France: { Paris: ["Paris", "Lyon", "Marseille"] },
+};
